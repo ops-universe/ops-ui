@@ -1,0 +1,5 @@
+# Shared product branding v1
+
+Canonical product identities, taglines and brand colors are derived from [standards 85211cd5f67df376ade71d590a8c991223920cdc](https://github.com/ops-universe/ops-standards/blob/85211cd5f67df376ade71d590a8c991223920cdc/ops-catalog.json). All 51 products have a purpose-specific, unique geometric line mark, with 64×64 icon and 360×80 wordmark in light and dark variants. The asset API is internal source for downstream scaffolding. Existing deployed product assets are not overwritten. These new marks are a shared brand proposal adopted by the current engineering milestone; no trademark clearance or public deployment is implied.
+
+Use `brandSvg(id,{mode:'dark',kind:'logo'})` and `brandSvg(id,{mode:'dark',kind:'icon'})`. The deterministic SVG renderer contains only fixed shapes and trusted catalog values; no external fonts, network references or scripts. Text uses local system fonts. Consumer assets should be pinned to a reviewed source commit and checked for drift. Palette contrast tests cover color pairs, not full visual accessibility.

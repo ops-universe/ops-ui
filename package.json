@@ -8,7 +8,11 @@
       "types": "./src/index.d.ts",
       "import": "./src/index.mjs"
     },
-    "./styles.css": "./src/styles.css"
+    "./styles.css": "./src/styles.css",
+    "./brand": {
+      "types": "./src/brand.d.ts",
+      "import": "./src/brand.mjs"
+    }
   },
   "files": [
     "src"
