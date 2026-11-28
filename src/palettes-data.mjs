@@ -1,3 +1,4 @@
+// Existing palettes preserved; canonical product colors from ops-standards 85211cd5f67df376ade71d590a8c991223920cdc.
 export const palettes = {
   "universe": {
     "light": {
@@ -377,6 +378,826 @@ export const palettes = {
       "accent": "#e5c29b",
       "border": "#615043",
       "ink": "#342419"
+    }
+  },
+  "agentops": {
+    "light": {
+      "bg": "#f0effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1f1b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#17162d",
+      "surface": "#17162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#9c98eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "sandboxops": {
+    "light": {
+      "bg": "#effaf6",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e59",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d24",
+      "surface": "#162d24",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebcc",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "a2aops": {
+    "light": {
+      "bg": "#f9effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#761b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2b162d",
+      "surface": "#2b162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#e598eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "browserops": {
+    "light": {
+      "bg": "#f8faef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#647819",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#282d16",
+      "surface": "#282d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#daeb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "skillops": {
+    "light": {
+      "bg": "#eff5fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b4c7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#16212d",
+      "surface": "#16212d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98c2eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "humanops": {
+    "light": {
+      "bg": "#faeff2",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b2f",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d161a",
+      "surface": "#2d161a",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98a9",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "contextops": {
+    "light": {
+      "bg": "#effaf0",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e23",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d18",
+      "surface": "#162d18",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98eb9f",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "memoryops": {
+    "light": {
+      "bg": "#f3effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#401b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#1e162d",
+      "surface": "#1e162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#b898eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "promptops": {
+    "light": {
+      "bg": "#faf7ef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e5d1b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d2516",
+      "surface": "#2d2516",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#ebd098",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "knowledgeops": {
+    "light": {
+      "bg": "#effafa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e7a",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d2c",
+      "surface": "#162d2c",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebe8",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "vectorops": {
+    "light": {
+      "bg": "#faeff8",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b65",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d1627",
+      "surface": "#2d1627",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98d6",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "modelops": {
+    "light": {
+      "bg": "#eff1fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b2b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#16192d",
+      "surface": "#16192d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98a6eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "inferenceops": {
+    "light": {
+      "bg": "#faf1ef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e271b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d1916",
+      "surface": "#2d1916",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eba398",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "finetuneops": {
+    "light": {
+      "bg": "#effaf4",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e45",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d1f",
+      "surface": "#162d1f",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebbb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "localops": {
+    "light": {
+      "bg": "#f7effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#621b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#26162d",
+      "surface": "#26162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#d398eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "edgeops": {
+    "light": {
+      "bg": "#fafaef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#757519",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d2d16",
+      "surface": "#2d2d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#ebeb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "gpuops": {
+    "light": {
+      "bg": "#eff7fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b617e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#16262d",
+      "surface": "#16262d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98d3eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "cacheops": {
+    "light": {
+      "bg": "#faeff4",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b44",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d161f",
+      "surface": "#2d161f",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98bb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "securityops": {
+    "light": {
+      "bg": "#f1faef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#277e1b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#182d16",
+      "surface": "#182d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#a2eb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "policyops": {
+    "light": {
+      "bg": "#f1effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#2c1b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#1a162d",
+      "surface": "#1a162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#a698eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "identityops": {
+    "light": {
+      "bg": "#faf4ef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e491b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d2016",
+      "surface": "#2d2016",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#ebbf98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "privacyops": {
+    "light": {
+      "bg": "#effaf8",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e66",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d27",
+      "surface": "#162d27",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebd7",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "auditops": {
+    "light": {
+      "bg": "#faeffa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b7a",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d162c",
+      "surface": "#2d162c",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98e8",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "riskops": {
+    "light": {
+      "bg": "#f7faef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#5b7b1a",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#252d16",
+      "surface": "#252d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#cfeb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "redteamops": {
+    "light": {
+      "bg": "#eff3fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b407e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#161e2d",
+      "surface": "#161e2d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98b7eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "supplychainops": {
+    "light": {
+      "bg": "#faeff0",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b23",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d1617",
+      "surface": "#2d1617",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb989f",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "testops": {
+    "light": {
+      "bg": "#effaf2",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e30",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d1a",
+      "surface": "#162d1a",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebaa",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "benchmarkops": {
+    "light": {
+      "bg": "#f5effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#4d1b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#21162d",
+      "surface": "#21162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#c298eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "feedbackops": {
+    "light": {
+      "bg": "#faf8ef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e6a1b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d2816",
+      "surface": "#2d2816",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#ebda98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "learningops": {
+    "light": {
+      "bg": "#eff9fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b757e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162b2d",
+      "surface": "#162b2d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98e4eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "simulationops": {
+    "light": {
+      "bg": "#faeff6",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b58",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d1624",
+      "surface": "#2d1624",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98cc",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "syntheticops": {
+    "light": {
+      "bg": "#f3faef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#3b7e1b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#1d2d16",
+      "surface": "#1d2d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#b3eb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "gatewayops": {
+    "light": {
+      "bg": "#eff0fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b1e7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#16162d",
+      "surface": "#16162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#989beb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "costops": {
+    "light": {
+      "bg": "#effaf5",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e51",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d22",
+      "surface": "#162d22",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98ebc6",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "paymentops": {
+    "light": {
+      "bg": "#f9effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#6e1b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#29162d",
+      "surface": "#29162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#de98eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "registryops": {
+    "light": {
+      "bg": "#f9faef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#6b7719",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2a2d16",
+      "surface": "#2a2d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#e1eb98",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "marketplaceops": {
+    "light": {
+      "bg": "#eff6fa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b547e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#16232d",
+      "surface": "#16232d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98c8eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "connectorops": {
+    "light": {
+      "bg": "#faeff2",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e1b37",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d161c",
+      "surface": "#2d161c",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#eb98b0",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "codeops": {
+    "light": {
+      "bg": "#effaef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#1b7e1b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#162d16",
+      "surface": "#162d16",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#98eb99",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "voiceops": {
+    "light": {
+      "bg": "#f3effa",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#381b7e",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#1c162d",
+      "surface": "#1c162d",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#b198eb",
+      "border": "#637080",
+      "ink": "#111820"
+    }
+  },
+  "multimodalops": {
+    "light": {
+      "bg": "#faf6ef",
+      "surface": "#ffffff",
+      "text": "#17212b",
+      "muted": "#485260",
+      "accent": "#7e551b",
+      "border": "#ccd3dc",
+      "ink": "#ffffff"
+    },
+    "dark": {
+      "bg": "#2d2316",
+      "surface": "#2d2316",
+      "text": "#f5f7fa",
+      "muted": "#c4ccd6",
+      "accent": "#ebc998",
+      "border": "#637080",
+      "ink": "#111820"
     }
   }
 };

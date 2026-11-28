@@ -1,0 +1,5 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {palettes,resolvePalette,paletteStyle} from '../src/palettes.mjs';
+const ids=["evalops","guardops","ragops","traceops","mcpops","workflowops","dataops","agentops","harnessops","sandboxops","a2aops","browserops","skillops","humanops","contextops","memoryops","promptops","knowledgeops","vectorops","documentops","modelops","inferenceops","finetuneops","localops","edgeops","gpuops","cacheops","securityops","policyops","identityops","privacyops","auditops","riskops","redteamops","supplychainops","testops","benchmarkops","feedbackops","learningops","simulationops","syntheticops","gatewayops","deployops","costops","paymentops","registryops","marketplaceops","connectorops","codeops","voiceops","multimodalops"];
+test('all 51 canonical products resolve distinct registered identities',()=>{assert.equal(new Set(ids).size,51);for(const id of ids){assert.equal(resolvePalette(id),id);assert.ok(palettes[id]);assert.equal(paletteStyle(id)['--ops-light-accent'],palettes[id].light.accent);}});
